@@ -14,7 +14,7 @@ MBA1 à l'**ESG Paris**, spécialisation *Innovation Technologique / Big Data & 
 
 ## 📌 Projets phares
 
-**[MBAESG_EVALUATION_ARCHITECTURE_BIGDATA](https://github.com/acaltras1/MBAESG_EVALUATION_ARCHITECTURE_BIGDATA)** — Pipeline de données complet (architecture Médaillon) sur Snowflake : ingestion S3, transformation SQL, visualisations Streamlit à partir d'offres d'emploi LinkedIn.
+**[Analyse des Offres d'Emploi LinkedIn avec Snowflake](https://github.com/acaltras1/linkedin-jobs-analysis-snowflake)** — Pipeline de données complet (architecture Médaillon) sur Snowflake : ingestion S3, transformation SQL, visualisations Streamlit à partir d'offres d'emploi LinkedIn.
 
 **RAINFOREST** — Rapport Power BI avec modèle en étoile et 49 mesures DAX.
 
